@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#332014"/>
+      <stop offset="56%" stop-color="#59351e"/>
+      <stop offset="100%" stop-color="#784828"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#faf7f2"/>
+  <rect x="48" y="48" width="1104" height="534" rx="24" fill="#ffffff" stroke="#d2c2ae" stroke-width="4"/>
+  <rect x="48" y="48" width="1104" height="190" rx="24" fill="url(#hdrGrad)"/>
+  <rect x="48" y="200" width="1104" height="38" fill="url(#hdrGrad)"/>
+  <rect x="96" y="84" width="420" height="40" rx="20" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
+  <text x="118" y="111" fill="#fef3e2" font-family="monospace" font-size="18" font-weight="bold">ANSI/BIFMA ERGONOMIC WORKSTATION GUIDE</text>
+  <text x="96" y="198" fill="#ffffff" font-family="Georgia, serif" font-size="56" font-weight="700">Standing Desk Height Calculator</text>
+  <text x="96" y="305" fill="#231710" font-family="sans-serif" font-size="30" font-weight="600">Seated Desk · Standing 90° Elbow · Chair Seat · Eye Line</text>
+  <text x="96" y="352" fill="#5c493c" font-family="sans-serif" font-size="24">Matches FlexiSpot E7 Pro/Plus, UPLIFT V2 Commercial, Vari &amp; ergonomic gear to your exact height.</text>
+  <rect x="96" y="424" width="290" height="106" rx="16" fill="#f6f1e9" stroke="#e6dccf" stroke-width="2"/>
+  <text x="122" y="460" fill="#5c493c" font-family="sans-serif" font-size="15" font-weight="700">SEATED DESK (5'9")</text>
+  <text x="122" y="508" fill="#59351e" font-family="sans-serif" font-size="42" font-weight="800">27.7"</text>
+  <rect x="410" y="424" width="290" height="106" rx="16" fill="#fef3e2" stroke="#b45309" stroke-width="2"/>
+  <text x="436" y="460" fill="#8a3d06" font-family="sans-serif" font-size="15" font-weight="700">STANDING DESK (5'9")</text>
+  <text x="436" y="508" fill="#b45309" font-family="sans-serif" font-size="42" font-weight="800">43.5"</text>
+  <rect x="724" y="424" width="380" height="106" rx="16" fill="#e8f5ec" stroke="#166534" stroke-width="2"/>
+  <text x="750" y="460" fill="#166534" font-family="sans-serif" font-size="15" font-weight="700">FIT VERDICT &amp; SPECS MATRIX</text>
+  <text x="750" y="505" fill="#166534" font-family="sans-serif" font-size="30" font-weight="800">7 Reviewed Models</text>
+</svg>

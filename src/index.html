@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Standing Desk Height Calculator — Seated, Standing &amp; Monitor Ergonomics + Desk Reviews</title>
+    <meta
+      name="description"
+      content="ANSI/BIFMA standing desk height calculator and side-by-side reviews. Compute exact seated chair height, seated & standing desk presets, monitor eye line, footrest advisory, and frame load fit."
+    />
+    <link rel="canonical" href="https://deskheightcalc.github.io/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="theme-color" content="#59351e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Standing Desk Height Calculator &amp; Ergonomic Fit Guide" />
+    <meta
+      property="og:description"
+      content="Calculate exact seated desk, 90° standing elbow height, chair seat, and monitor eye line—then compare top standing desks matched to your height and load."
+    />
+    <meta property="og:url" content="https://deskheightcalc.github.io/" />
+    <meta property="og:image" content="https://deskheightcalc.github.io/og-card.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://deskheightcalc.github.io/og-card.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Standing Desk Height & Ergonomics Calculator",
+            "url": "https://deskheightcalc.github.io/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any",
+            "isAccessibleForFree": true,
+            "description": "ANSI/BIFMA ergonomic calculator for seated chair height, seated and standing desk surface presets, monitor eye-line targets, and frame stability matching."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How high should my standing desk be when sitting and standing?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "When standing with relaxed shoulders and wearing your normal shoes on a standing mat, set the desk top right at or slightly below your 90-degree elbow bend (about 62% of standing height plus footwear and mat thickness). When seated with feet flat on the floor, aim for your chair seat height plus about 13.5% of standing height so wrists stay neutral."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why do petite users under 5'4\" struggle with standard desks?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Standard fixed desks sit at 28 to 29 inches high, and many 2-stage standing desks stop at 25 to 26 inches. Users 5'0\" to 5'4\" often need a 23.5 to 25.0 inch seated surface—meaning an ANSI/BIFMA low-range standing desk (such as the UPLIFT V2 Commercial down to 22.6 inches) or an angled footrest is essential to prevent shoulder shrugging."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When is a 4-leg or lower-crossbar standing desk worth it?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "If you are 5'10\" or taller (setting standing heights above 44 inches) or run heavy dual/triple monitor arms on carpet, 2-leg frames experience greater leverage and front-to-back wobble. A 4-leg frame like the FlexiSpot E7 Plus or a crossbar commercial frame dramatically stiffens typing stability."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Where should the top of my monitor sit for proper neck posture?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Align the top bezel (or upper third of the display) directly with your horizontal eye line while looking straight ahead, placing the center of the screen 10 to 20 degrees below eye level. A constant-force monitor arm like the Ergotron LX bridges the 3 to 5 inch shortfall common with factory stands."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "VideoObject",
+            "name": "I Compared the MOST POPULAR Standing Desks — Vernal vs Uplift vs FlexiSpot vs DeskHaus",
+            "description": "Hands-on wobble, frame engineering, and height-range comparison of popular standing desks including UPLIFT and FlexiSpot by Ahnestly.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/lhcXiXx8DlQ/hqdefault.jpg",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/lhcXiXx8DlQ",
+            "uploadDate": "2024-01-01"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Desk Setup Ergonomics | Standing Desk, Ergonomic Chair, Tech, Posture",
+            "description": "Practical ergonomics walkthrough showing seated and standing desk posture, chair alignment, and monitor placement by Maisy Leigh.",
+            "thumbnailUrl": "https://i.ytimg.com/vi/zPYQ5_Y2OBQ/hqdefault.jpg",
+            "embedUrl": "https://www.youtube-nocookie.com/embed/zPYQ5_Y2OBQ",
+            "uploadDate": "2023-01-01"
+          }
+        ]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="editorial-hdr">
+      <div class="container hdr-flex">
+        <div>
+          <span class="hero-badge">ANSI/BIFMA G1-2013 ERGONOMICS // STANDING DESK FIT GUIDE</span>
+          <h1>Standing Desk Height Calculator</h1>
+          <p class="subtitle">
+            Compute your exact seated chair height, seated &amp; standing desk LED presets, monitor eye line, and stability match across top-rated desks.
+          </p>
+        </div>
+        <div class="hdr-actions no-print">
+          <button id="copy-link-btn" type="button" class="btn-large secondary">Copy Sizing Link</button>
+          <button id="print-btn" type="button" class="btn-large secondary">Print Ergonomic Sheet</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="disclosure-banner" aria-label="Affiliate disclosure">
+        <strong>Affiliate Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases.
+        Ergonomic targets follow ANSI/BIFMA G1-2013 &amp; OSHA workstation guidelines; links check live availability on Amazon.
+      </section>
+
+      <section class="result-cards" aria-label="Computed ergonomic measurements" aria-live="polite">
+        <div class="stat-card">
+          <span class="stat-label">CHAIR SEAT HEIGHT</span>
+          <strong class="stat-num" id="out-chair">18.4"</strong>
+          <span class="stat-sub" id="out-chair-sub">46.7 cm · 90° flat-foot knee angle</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">SEATED DESK SURFACE</span>
+          <strong class="stat-num" id="out-seated-desk">27.7"</strong>
+          <span class="stat-sub" id="out-seated-sub">70.4 cm · Under-desk clearance 26.7"</span>
+        </div>
+        <div class="stat-card accent-amber">
+          <span class="stat-label">STANDING DESK SURFACE</span>
+          <strong class="stat-num" id="out-standing-desk">43.5"</strong>
+          <span class="stat-sub" id="out-standing-sub">110.5 cm · 90° elbow incl. 0.8" mat</span>
+        </div>
+        <div class="stat-card accent-amber">
+          <span class="stat-label">MONITOR TOP EYE LINE</span>
+          <strong class="stat-num" id="out-eye-line">49.1" / 65.3"</strong>
+          <span class="stat-sub" id="out-eye-sub">Seated / Standing (+21.8" above desk)</span>
+        </div>
+      </section>
+
+      <div class="calc-grid">
+        <section class="panel" aria-labelledby="inputs-heading">
+          <h2 id="inputs-heading">1. Body &amp; Workstation Inputs</h2>
+
+          <div class="field-group">
+            <label for="in-height-ft">
+              Your Standing Height (Barefoot)
+              <span id="height-cm-badge" class="hint-inline">175.3 cm</span>
+            </label>
+            <div class="two-col">
+              <select id="in-height-ft" aria-label="Standing height feet">
+                <option value="4">4 ft</option>
+                <option value="5" selected>5 ft</option>
+                <option value="6">6 ft</option>
+              </select>
+              <select id="in-height-in" aria-label="Standing height inches"></select>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="field-group">
+              <label for="in-shoe-mat">Footwear / Standing Mat (in)</label>
+              <input id="in-shoe-mat" type="number" min="0" max="2" step="0.25" value="0.75" />
+              <span class="hint">0" barefoot · 0.75" shoes/mat · 1.5"–2" thick mat + shoes</span>
+            </div>
+
+            <div class="field-group">
+              <label for="in-desktop-thick">Desktop Thickness (in)</label>
+              <input id="in-desktop-thick" type="number" min="0.75" max="1.5" step="0.25" value="1.0" />
+              <span class="hint">0.75"–1.0" laminate · 1.25"–1.5" solid butcher block</span>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="in-gear-weight">
+              Gear Weight Load (Monitors + PC + Arms, lbs)
+              <span id="total-load-badge" class="hint-inline">130 lbs total w/ top</span>
+            </label>
+            <input id="in-gear-weight" type="number" min="10" max="450" step="5" value="85" />
+            <span class="hint">We automatically add an estimated desktop slab weight (~45 lbs per 1" thickness) when checking frame lift ratings.</span>
+          </div>
+
+          <div class="field-group">
+            <label for="in-stability">Frame Stability &amp; Height Priority</label>
+            <select id="in-stability">
+              <option value="standard-2leg" selected>Standard 2-Leg Dual Motor (Balanced Everyday Office)</option>
+              <option value="tall-low-wobble">Tall / Low-Wobble Priority (4-Leg or Crossbar — Ideal for 5'10"+)</option>
+              <option value="compact-petite">Compact / Petite Low-Range (Min ≤ 24.5" — Ideal for ≤ 5'4")</option>
+            </select>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="diagram-heading">
+          <h2 id="diagram-heading">2. Live Seated vs. Standing Posture Blueprint</h2>
+          <div id="posture-svg-wrap" class="svg-frame"></div>
+          <div id="footrest-advisory" class="advisory-box warn" aria-live="polite"></div>
+          <div id="stability-note" class="stability-note" aria-live="polite"></div>
+        </section>
+      </div>
+
+      <section class="panel" aria-labelledby="compare-heading">
+        <div class="panel-head">
+          <h2 id="compare-heading">3. Side-by-Side Specs Comparison Table</h2>
+          <span class="hint">Live fit verdicts updated to your height, desktop thickness, load, and stability priority</span>
+        </div>
+        <div class="table-scroll">
+          <table class="specs-table" aria-label="Standing desk and ergonomic gear specifications comparison">
+            <thead>
+              <tr>
+                <th>Model &amp; Category</th>
+                <th>Fit Verdict</th>
+                <th>Effective Range / Lift</th>
+                <th>Capacity</th>
+                <th>Frame Architecture</th>
+                <th>Warranty</th>
+                <th class="no-print">Check Live</th>
+              </tr>
+            </thead>
+            <tbody id="specs-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="reviews-heading">
+        <div class="panel-head">
+          <h2 id="reviews-heading">4. Hands-On Ergonomic Reviews &amp; Fit Verdicts</h2>
+          <span class="hint">Sorted by live fit verdict for your exact measurements (no hardcoded prices or star ratings)</span>
+        </div>
+        <div id="review-cards" class="review-cards"></div>
+      </section>
+
+      <section class="panel media-panel no-print" aria-labelledby="visual-heading">
+        <div class="panel-head">
+          <h2 id="visual-heading">5. Ergonomic Setup Visuals &amp; Independent Desk Tests</h2>
+          <span class="hint">Reference posture profiles and hands-on wobble comparisons</span>
+        </div>
+
+        <div class="media-grid">
+          <figure class="media-card">
+            <img
+              src="./images/standing-desk-setup.png"
+              alt="Clean dual-monitor walnut standing desk workstation with monitor arm, ergonomic mesh task chair, and anti-fatigue floor mat"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>Balanced Standing Workstation:</strong> Pairing an eye-line monitor arm with a contoured standing mat prevents neck strain and static heel lock.
+            </figcaption>
+          </figure>
+          <figure class="media-card">
+            <img
+              src="./images/desk-ergonomics-profile.png"
+              alt="Side profile ergonomic posture comparison showing 90-degree seated and standing elbow alignment and eye-level monitor sightline"
+              loading="lazy"
+            />
+            <figcaption>
+              <strong>90° Elbow &amp; Horizontal Gaze Check:</strong> Keep wrists flat across the keyboard and raise the monitor top bezel directly to horizontal eye level.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="media-grid" style="margin-top: 18px">
+          <div class="video-card">
+            <button
+              type="button"
+              class="yt-facade"
+              data-yt-id="lhcXiXx8DlQ"
+              data-yt-title="I Compared the MOST POPULAR Standing Desks — Vernal vs Uplift vs FlexiSpot vs DeskHaus"
+              aria-label="Play video: I Compared the MOST POPULAR Standing Desks by Ahnestly"
+            >
+              <img
+                src="https://i.ytimg.com/vi/lhcXiXx8DlQ/hqdefault.jpg"
+                alt="Video thumbnail: Standing desk wobble and stability comparison by Ahnestly"
+                loading="lazy"
+              />
+              <span class="play-pill">▶ Play Desk Comparison</span>
+            </button>
+            <div class="video-meta">
+              <strong>I Compared the MOST POPULAR Standing Desks — Vernal vs Uplift vs FlexiSpot vs DeskHaus</strong>
+              <span class="hint">Ahnestly · Click to play privacy-enhanced YouTube embed</span>
+            </div>
+          </div>
+
+          <div class="video-card">
+            <button
+              type="button"
+              class="yt-facade"
+              data-yt-id="zPYQ5_Y2OBQ"
+              data-yt-title="Desk Setup Ergonomics | Standing Desk, Ergonomic Chair, Tech, Posture"
+              aria-label="Play video: Desk Setup Ergonomics by Maisy Leigh"
+            >
+              <img
+                src="https://i.ytimg.com/vi/zPYQ5_Y2OBQ/hqdefault.jpg"
+                alt="Video thumbnail: Desk Setup Ergonomics guide by Maisy Leigh"
+                loading="lazy"
+              />
+              <span class="play-pill">▶ Play Ergonomics Guide</span>
+            </button>
+            <div class="video-meta">
+              <strong>Desk Setup Ergonomics | Standing Desk, Ergonomic Chair, Tech, Posture</strong>
+              <span class="hint">Maisy Leigh · Click to play privacy-enhanced YouTube embed</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel faq-panel no-print" aria-labelledby="faq-heading">
+        <h2 id="faq-heading">Frequently Asked Questions</h2>
+        <details class="faq-item" open>
+          <summary>How high should my standing desk be when sitting and standing?</summary>
+          <p>
+            When standing with relaxed shoulders in your everyday footwear on a standing mat, set the desktop right at your 90-degree elbow bend (~62% of standing height plus footwear and mat thickness). When seated with feet flat on the floor, aim for chair seat height plus ~13.5% of standing height so forearms stay level and wrists stay straight.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Why do petite users under 5'4" struggle with standard desks?</summary>
+          <p>
+            Standard fixed office desks sit at 28"–29" high, and many 2-stage electric desks bottom out at 25"–26". If you are 5'0"–5'4", your true ergonomic seated height is closer to 23.5"–25.0". Choosing a 3-stage ANSI/BIFMA low-range desk (like the UPLIFT V2 Commercial reaching 22.6") eliminates shoulder hunching without needing a footrest.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>When is a 4-leg or lower-crossbar standing desk worth it?</summary>
+          <p>
+            Once standing presets climb past 44" (common for anyone 5'10" or taller), standard 2-leg columns have more front-to-back leverage—especially on carpeted floors or with spring-mounted dual monitor arms. A 4-leg frame (such as the FlexiSpot E7 Plus) or a bolted crossbar frame dramatically dampens typing monitor wobble.
+          </p>
+        </details>
+        <details class="faq-item">
+          <summary>Where should the top of my monitor sit for proper neck posture?</summary>
+          <p>
+            Position the top bezel (or upper third of the active panel) right at horizontal eye height so your eyes angle downward 10°–20° toward screen center. Because most factory monitor stands sit 16"–18" above the desk while adults need 19"–23.5", a quality constant-force monitor arm is one of the highest-impact ergonomic upgrades.
+          </p>
+        </details>
+      </section>
+    </main>
+
+    <footer class="editorial-ftr">
+      <div class="container ftr-row">
+        <span>deskheightcalc · MIT Open Source · ANSI/BIFMA G1-2013 &amp; OSHA Ergonomic Workstation Guide</span>
+        <span>As an Amazon Associate I earn from qualifying purchases.</span>
+      </div>
+    </footer>
+
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "flexispot-e7-pro",
+    "name": "FlexiSpot E7 Pro Dual-Motor Standing Desk",
+    "brand": "FlexiSpot",
+    "category": "desk",
+    "categoryLabel": "Standing Desk",
+    "bestFor": "Best Overall Dual-Motor Capacity",
+    "minHeightIn": 25.0,
+    "maxHeightIn": 50.6,
+    "weightCapacityLbs": 440,
+    "frameType": "C-Frame 2-Leg (3-Stage)",
+    "hasCrossbarOr4Leg": false,
+    "warrantyYears": 15,
+    "specSummary": "Range: 25.0\"–50.6\" · Capacity: 440 lbs · C-Frame 2-Leg · 15-Yr Warranty",
+    "editorialSummary": "Upgrading the classic E7 with a rear-offset C-frame column layout and magnetic under-desk cable tray, the E7 Pro lifts 440 lbs quietly across a 25.0\"–50.6\" range that fits most 5'3\" to 6'5\" users cleanly.",
+    "pros": [
+      "High 440 lb dual-motor lift handles solid hardwood tops and triple-monitor arms effortlessly",
+      "C-frame leg offset maximizes under-desk knee room and hides cables inside a magnetic steel tray",
+      "3-stage telescopic columns glide smoothly up to 50.6\" with 4 memory height presets and USB port"
+    ],
+    "cons": [
+      "25.0\" minimum height sits slightly high for petite users under 5'2\" without a footrest",
+      "At extensions above 46\", 2-leg C-frames show minor front-to-back flex compared to 4-leg frames"
+    ],
+    "searchQuery": "FlexiSpot E7 Pro Dual Motor Standing Desk"
+  },
+  {
+    "id": "uplift-v2-commercial",
+    "name": "UPLIFT V2 Commercial C-Frame Standing Desk",
+    "brand": "UPLIFT Desk",
+    "category": "desk",
+    "categoryLabel": "Standing Desk",
+    "bestFor": "Best for Petite Users (5'0\"+) & Crossbar Stability",
+    "minHeightIn": 22.6,
+    "maxHeightIn": 48.7,
+    "weightCapacityLbs": 355,
+    "frameType": "C-Frame + Lower Crossbar",
+    "hasCrossbarOr4Leg": true,
+    "warrantyYears": 15,
+    "specSummary": "Range: 22.6\"–48.7\" (ANSI/BIFMA) · Capacity: 355 lbs · Lower Crossbar · 15-Yr Warranty",
+    "editorialSummary": "Engineered to meet ANSI/BIFMA G1-2013 low-height standards, the UPLIFT V2 Commercial drops all the way to 22.6\" while adding a bolted lower crossbar that dramatically cuts lateral and fore-aft sway while typing.",
+    "pros": [
+      "Drops down to 22.6\"—ideal ergonomic seated height for petite users 5'0\"–5'4\" with zero footrest required",
+      "Structural lower steel crossbar stiffens the frame noticeably when standing at full height",
+      "48 threaded frame mounting points support under-desk keyboard trays, CPU mounts, and cable channels"
+    ],
+    "cons": [
+      "48.7\" max height can feel tight for users over 6'5\" standing on thick 1\"+ anti-fatigue mats",
+      "Lower crossbar sits near the back of the footwell—long-legged users should check seated shin clearance"
+    ],
+    "searchQuery": "UPLIFT V2 Commercial Standing Desk C Frame"
+  },
+  {
+    "id": "flexispot-e7-plus",
+    "name": "FlexiSpot E7 Plus 4-Leg Heavy-Duty Standing Desk",
+    "brand": "FlexiSpot",
+    "category": "desk",
+    "categoryLabel": "Standing Desk",
+    "bestFor": "Best 4-Leg Stability for Tall Users & Heavy Rigs",
+    "minHeightIn": 26.0,
+    "maxHeightIn": 51.6,
+    "weightCapacityLbs": 540,
+    "frameType": "4-Leg Dual-Motor Base",
+    "hasCrossbarOr4Leg": true,
+    "warrantyYears": 15,
+    "specSummary": "Range: 26.0\"–51.6\" · Capacity: 540 lbs · 4-Leg Stability · 15-Yr Warranty",
+    "editorialSummary": "Built on four heavy-gauge steel legs linked by dual synchronized driveshafts, the E7 Plus eliminates the front-to-back monitor bounce that plagues 2-leg desks at tall standing extensions, while carrying up to 540 lbs.",
+    "pros": [
+      "Four-post architecture locks out front-to-back wobble even at 46\"–51.6\" standing heights",
+      "Massive 540 lb lift capacity supports butcher-block slabs, PC towers, studio monitors, and multi-screen rigs",
+      "51.6\" top height accommodates tall users up to 6'8\" wearing shoes on a standing mat"
+    ],
+    "cons": [
+      "26.0\" minimum height is too tall for seated typing if you are under 5'5\" without a footrest",
+      "Heavier frame assembly takes longer to build and limits clamp placement directly over the side leg rails"
+    ],
+    "searchQuery": "FlexiSpot E7 Plus 4 Leg Standing Desk"
+  },
+  {
+    "id": "vari-electric-desk",
+    "name": "Vari Electric Standing Desk",
+    "brand": "Vari",
+    "category": "desk",
+    "categoryLabel": "Standing Desk",
+    "bestFor": "Fastest 5-Minute Tool-Light Assembly",
+    "minHeightIn": 25.0,
+    "maxHeightIn": 50.5,
+    "weightCapacityLbs": 200,
+    "frameType": "T-Frame 2-Leg (Pre-Mounted)",
+    "hasCrossbarOr4Leg": false,
+    "warrantyYears": 5,
+    "specSummary": "Range: 25.0\"–50.5\" · Capacity: 200 lbs · T-Frame 2-Leg · 5-Yr Warranty",
+    "editorialSummary": "Vari ships its laminate top with slide-lock brackets pre-installed so legs click into place in roughly five minutes—ideal for clean single- or dual-monitor home offices prioritizing effortless setup over extreme load limits.",
+    "pros": [
+      "Pre-assembled top rails let one person finish setup in minutes with included T-handle hex key",
+      "Wide 25.0\"–50.5\" height span covers most 5'3\" to 6'5\" users cleanly with 4 memory presets",
+      "Includes hooks and coasters with a durable, scratch-resistant 1.25\" commercial-grade laminate top"
+    ],
+    "cons": [
+      "200 lb weight capacity leaves thinner safety margins once you add heavy solid-wood tops or large PCs",
+      "T-frame 2-leg geometry and 5-year warranty trail 4-leg and 15-year commercial-grade competitors"
+    ],
+    "searchQuery": "Vari Electric Standing Desk"
+  },
+  {
+    "id": "steelcase-branch-chair",
+    "name": "Steelcase Series 1 / Branch Ergonomic Office Chair",
+    "brand": "Steelcase / Branch",
+    "category": "chair",
+    "categoryLabel": "Ergonomic Chair",
+    "bestFor": "Best Seated Posture Anchor (16.5\"–21.0\" Seat)",
+    "minSeatHeightIn": 16.5,
+    "maxSeatHeightIn": 21.0,
+    "weightCapacityLbs": 400,
+    "frameType": "Sync-Tilt Mesh Task Chair",
+    "hasCrossbarOr4Leg": true,
+    "warrantyYears": 12,
+    "specSummary": "Seat Height: 16.5\"–21.0\" · Adjustable Lumbar & 4D Arms · Weight-Activated Tilt",
+    "editorialSummary": "Proper standing desk ergonomics still begins with your seated posture: a 16.5\"–21.0\" pneumatic cylinder, depth-adjustable seat pan, and firm lumbar cradle let your thighs stay parallel to the floor while elbows meet the desk at 90°.",
+    "pros": [
+      "16.5\"–21.0\" seat range covers nearly every adult height from 5'1\" to 6'5\" with flat-foot support",
+      "Height- and pivot-adjustable armrests bridge forearm support seamlessly to your seated desk edge",
+      "Flexor backrest and adjustable lumbar strip maintain neutral spinal curvature across long sessions"
+    ],
+    "cons": [
+      "Petite users under 5'1\" may still want a low-cylinder option or angled footrest for 15.5\"–16.0\" seats",
+      "Breathable mesh back feels firmer than plush executive cushions during the first week of break-in"
+    ],
+    "searchQuery": "Steelcase Series 1 Ergonomic Office Chair"
+  },
+  {
+    "id": "ergotron-lx-arm",
+    "name": "Ergotron LX Single Monitor Arm",
+    "brand": "Ergotron",
+    "category": "monitor-arm",
+    "categoryLabel": "Monitor Arm",
+    "bestFor": "Essential Eye-Line Monitor Elevation",
+    "verticalLiftIn": 13.0,
+    "maxClampIn": 2.6,
+    "weightCapacityLbs": 25,
+    "frameType": "Constant-Force Aluminum Arm",
+    "hasCrossbarOr4Leg": true,
+    "warrantyYears": 10,
+    "specSummary": "Vertical Lift: 13.0\" · Load: 7–25 lbs · Clamp: up to 2.6\" top · 10-Yr Warranty",
+    "editorialSummary": "Most factory monitor stands sit 3\"–5\" too low, forcing subtle downward neck flexion when standing. The Ergotron LX's constant-force spring delivers 13\" of effortless vertical travel so the top bezel meets your exact eye line.",
+    "pros": [
+      "13\" vertical lift range aligns screen top bezel with OSHA eye-line targets without stacking books",
+      "Patented mechanical spring mechanism holds exact tension for a decade without gas-piston sag",
+      "Frees up valuable desktop depth for ergonomic keyboard-and-mouse wrist positioning"
+    ],
+    "cons": [
+      "25 lb per-arm cap excludes ultra-heavy 49\" curved super-ultrawides (step up to the Ergotron HX)",
+      "Polished cast-aluminum build costs more upfront than generic budget gas-spring monitor arms"
+    ],
+    "searchQuery": "Ergotron LX Single Monitor Desk Arm"
+  },
+  {
+    "id": "ergodriven-topo-mat",
+    "name": "Topo by Ergodriven Active Anti-Fatigue Standing Desk Mat",
+    "brand": "Ergodriven",
+    "category": "accessory",
+    "categoryLabel": "Standing Accessory",
+    "bestFor": "Best Active Micro-Movement Standing Mat",
+    "matThicknessIn": 0.75,
+    "weightCapacityLbs": 999,
+    "frameType": "Contoured Terrain Polyurethane",
+    "hasCrossbarOr4Leg": true,
+    "warrantyYears": 7,
+    "specSummary": "Core Cushion: ~0.75\" · Contoured Ramp & Heel Mound · One-Foot Slide Repositioning",
+    "editorialSummary": "Unlike flat kitchen gel mats that encourage static heel locking, Topo's sculpted perimeter ramps and center teardrop cue subtle calf stretches and weight shifts—making 45-to-60 minute standing blocks far easier on knees and lower backs.",
+    "pros": [
+      "Calculated terrain edges let you stretch calves and shift stances naturally without looking down",
+      "Slides cleanly under your desk with one foot whenever you transition back to your task chair",
+      "Dense single-piece polyurethane resists flattening out over years of daily standing work"
+    ],
+    "cons": [
+      "Adds ~0.75\" underfoot—remember to bump your standing desk memory preset upward accordingly",
+      "Sculpted outer ridge requires a slightly wider clear floor zone beside chair casters"
+    ],
+    "searchQuery": "Topo by Ergodriven Anti Fatigue Standing Desk Mat"
+  }
+]
